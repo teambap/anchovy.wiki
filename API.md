@@ -118,4 +118,20 @@
 
 # for debug
 
-### 
+## /user/home.bap
+사용자 조회
+```
+/user/home.bap
+```
+
+## /item/list.bap
+아이템 조회
+```
+/item/list.bap
+```
+
+## item/add.bap
+아이템 추가
+```
+/item/add.bap
+```
