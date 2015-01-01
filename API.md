@@ -105,14 +105,17 @@
 데이터 없음
 ```
 {
-    "code": "400",
-    "desc": "Bad Request"
+    "code": "404",
+    "desc": "Not Found"
 }
 ```
 
 잘못된 요청
 ```
-
+{
+    "code": "400",
+    "desc": "Bad Request"
+}
 ```
 
 
