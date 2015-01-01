@@ -91,6 +91,31 @@
     "desc": "OK"
 }
 ```
+
+## Exceptions
+
+로그인 요청
+```
+{
+    "code": "401",
+    "desc": "Authorize Error"
+}
+```
+
+데이터 없음
+```
+{
+    "code": "400",
+    "desc": "Bad Request"
+}
+```
+
+잘못된 요청
+```
+
+```
+
+
 # for debug
 
 ### 
